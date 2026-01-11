@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+flask-wtf
+wtforms
+email-validator
+bleach
+flask_login
+flask_talisman
+argon2-cffi
+cryptography
+python-json-logger
+dotenv
